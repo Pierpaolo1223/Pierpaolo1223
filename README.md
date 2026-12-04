@@ -9,9 +9,10 @@ Backend, Distributed Systems & Application Security Engineer.
 
 ##### Open Source Contributions
 
+
 * **[rabbitmq/rabbitmq-amqp-python-client](https://github.com/rabbitmq/rabbitmq-amqp-python-client/pulls?q=is%3Apr+author%3APierpaolo1223)** — Code contributions and Pull Requests to the official Python AMQP 1.0 client for RabbitMQ 4.x.
-* * **[redis/redis#16123](https://github.com/redis/redis/issues/16123)** — Reported and solved unbounded reply amplification (~2.9 GiB RSS / 16s main-thread block) when LIMIT is omitted on BITRANGEINTARRAY (Redis 8.12), leading to accepted documentation updates.
-* * **[antirez/ds4 (DwarfStar 4)](https://github.com/antirez/ds4/issues?q=is%3Aissue+author%3APierpaolo1223+%22%5BSECURITY%5D%22+in%3Atitle)** — Reported 2 security bugs on Salvatore Sanfilippo's local inference engine (1 resolved/closed, 1 currently in progress).
+* **[redis/redis#16123](https://github.com/redis/redis/issues/16123)** — Reported and solved unbounded reply amplification (~2.9 GiB RSS / 16s main-thread block) when LIMIT is omitted on BITRANGEINTARRAY (Redis 8.12), leading to accepted documentation updates.
+* **[antirez/ds4 (DwarfStar 4)](https://github.com/antirez/ds4/issues?q=is%3Aissue+author%3APierpaolo1223+%22%5BSECURITY%5D%22+in%3Atitle)** — Reported 2 security bugs on Salvatore Sanfilippo's local inference engine (1 resolved/closed, 1 currently in progress).
 
 ##### Security Research & Responsible Disclosure
 - **[rabbitmq/rabbitmq-server (GHSA-c22p-g5xq-x5jm)](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-c22p-g5xq-x5jm)** — Discovered and reported a High-severity Cross-Site Request Forgery (CSRF) vulnerability in the Management API via `text/plain` interpretation conflict (CVSS 7.6), patched across RabbitMQ 3.13.x through 4.4.x.
