@@ -18,4 +18,4 @@ Backend, Distributed Systems & Application Security Engineer.
 
 ##### Security Research & Responsible Disclosure
 - **[rabbitmq/rabbitmq-server (CVE-2026-144234)](https://github.com/rabbitmq/rabbitmq-server/security/advisories/GHSA-c22p-g5xq-x5jm)** — Discovered and reported a High-severity Cross-Site Request Forgery (CSRF) vulnerability in the Management API via `text/plain` interpretation conflict (CVSS 7.6), patched across RabbitMQ 3.13.x through 4.4.x. [(NVD Record)](https://nvd.nist.gov/vuln/detail/cve-2026-144234)
-* Active security audits and coordinated vulnerability disclosures (currently under triage/remediation) affecting major ecosystem tools and platforms, including **RabbitMQ Server**, **CrewAI**, and **PagoPA**.
+* Active security audits and coordinated vulnerability disclosures (currently under triage/remediation) affecting major ecosystem tools and platforms, including **CrewAI** and **PagoPA**.
